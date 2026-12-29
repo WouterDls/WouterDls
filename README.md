@@ -17,6 +17,10 @@ Here are some ideas to get you started:
 
 I’m a postdoctoral research fellow in computational electromagnetic geophysics at the University of British Columbia’s Geophysical Inversion Facility. I write software for fast electromagnetic forward modeling and inversion. My current work includes gradient-based inversion and machine learning for classifying unexploded ordnance from electromagnetic induction data.
 
+
+[Publications](https://www.wouterdeleersnyder.be/publications/) · [Research projects](https://www.wouterdeleersnyder.be/projects/)
+
+
 ## Selected projects
 
 - [empygrad](https://github.com/emsig/empygrad) — analytical gradients for electromagnetic simulation and inversion in layered, anisotropic media, built on empymod.
